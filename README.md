@@ -103,4 +103,4 @@ Yes. It performs read-only HTTP GET checks on 12 well-known misconfiguration pat
 
 Distributed under the MIT License. See [LICENSE](LICENSE).
 
-© 2026 TAVARDT.
+© 2027 TAVARDT.
